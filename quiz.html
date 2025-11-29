@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quiz interactif - Testez vos connaissances en développement web">
+    <title>Quiz - Mon Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2 class="logo">Mon Portfolio</h2>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="parcours.html" class="nav-link">Parcours</a></li>
+                <li><a href="competences.html" class="nav-link">Compétences</a></li>
+                <li><a href="experiences.html" class="nav-link">Expériences</a></li>
+                <li><a href="manifestations.html" class="nav-link">Manifestations</a></li>
+                <li><a href="matieres.html" class="nav-link">Matières</a></li>
+                <li><a href="passions.html" class="nav-link">Passions</a></li>
+                <li><a href="quiz.html" class="nav-link active">Quiz</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="temoignage.html" class="nav-link">Témoignage</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Quiz Développement Web</h1>
+            <p class="page-subtitle">Testez vos connaissances en programmation web</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="page-content">
+        <div class="container">
+            <div class="quiz-container">
+                <form id="quizForm">
+                    <!-- Question 1 -->
+                    <div class="quiz-question">
+                        <span class="question-number">Question 1</span>
+                        <p class="question-text">Que signifie HTML ?</p>
+                        <div class="quiz-options">
+                            <div class="quiz-option">
+                                <input type="radio" id="q1a" name="q1" value="a">
+                                <label for="q1a">Hyper Text Markup Language</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q1b" name="q1" value="b">
+                                <label for="q1b">High Tech Modern Language</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q1c" name="q1" value="c">
+                                <label for="q1c">Home Tool Markup Language</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q1d" name="q1" value="d">
+                                <label for="q1d">Hyperlinks and Text Markup Language</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="quiz-question">
+                        <span class="question-number">Question 2</span>
+                        <p class="question-text">Quelle balise HTML est utilisée pour créer un lien hypertexte ?</p>
+                        <div class="quiz-options">
+                            <div class="quiz-option">
+                                <input type="radio" id="q2a" name="q2" value="a">
+                                <label for="q2a">&lt;link&gt;</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q2b" name="q2" value="b">
+                                <label for="q2b">&lt;a&gt;</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q2c" name="q2" value="c">
+                                <label for="q2c">&lt;href&gt;</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q2d" name="q2" value="d">
+                                <label for="q2d">&lt;url&gt;</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 3 -->
+                    <div class="quiz-question">
+                        <span class="question-number">Question 3</span>
+                        <p class="question-text">Quelle propriété CSS est utilisée pour changer la couleur du texte ?
+                        </p>
+                        <div class="quiz-options">
+                            <div class="quiz-option">
+                                <input type="radio" id="q3a" name="q3" value="a">
+                                <label for="q3a">text-color</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q3b" name="q3" value="b">
+                                <label for="q3b">color</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q3c" name="q3" value="c">
+                                <label for="q3c">font-color</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q3d" name="q3" value="d">
+                                <label for="q3d">text-style</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 4 -->
+                    <div class="quiz-question">
+                        <span class="question-number">Question 4</span>
+                        <p class="question-text">Quel est le bon endroit pour insérer du code JavaScript dans un
+                            document HTML ?</p>
+                        <div class="quiz-options">
+                            <div class="quiz-option">
+                                <input type="radio" id="q4a" name="q4" value="a">
+                                <label for="q4a">Dans la section &lt;head&gt;</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q4b" name="q4" value="b">
+                                <label for="q4b">Dans la section &lt;body&gt;</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q4c" name="q4" value="c">
+                                <label for="q4c">Les deux sont corrects</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q4d" name="q4" value="d">
+                                <label for="q4d">Dans un fichier séparé uniquement</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 5 -->
+                    <div class="quiz-question">
+                        <span class="question-number">Question 5</span>
+                        <p class="question-text">Comment déclare-t-on une variable en JavaScript (ES6+) ?</p>
+                        <div class="quiz-options">
+                            <div class="quiz-option">
+                                <input type="radio" id="q5a" name="q5" value="a">
+                                <label for="q5a">variable myVar;</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q5b" name="q5" value="b">
+                                <label for="q5b">let myVar;</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q5c" name="q5" value="c">
+                                <label for="q5c">v myVar;</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q5d" name="q5" value="d">
+                                <label for="q5d">declare myVar;</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 6 -->
+                    <div class="quiz-question">
+                        <span class="question-number">Question 6</span>
+                        <p class="question-text">Quelle méthode JavaScript est utilisée pour sélectionner un élément par
+                            son ID ?</p>
+                        <div class="quiz-options">
+                            <div class="quiz-option">
+                                <input type="radio" id="q6a" name="q6" value="a">
+                                <label for="q6a">getElement(id)</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q6b" name="q6" value="b">
+                                <label for="q6b">getElementById(id)</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q6c" name="q6" value="c">
+                                <label for="q6c">selectElement(id)</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q6d" name="q6" value="d">
+                                <label for="q6d">querySelector(id)</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 7 -->
+                    <div class="quiz-question">
+                        <span class="question-number">Question 7</span>
+                        <p class="question-text">Quelle propriété CSS est utilisée pour créer un espace entre le contenu
+                            et la bordure ?</p>
+                        <div class="quiz-options">
+                            <div class="quiz-option">
+                                <input type="radio" id="q7a" name="q7" value="a">
+                                <label for="q7a">margin</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q7b" name="q7" value="b">
+                                <label for="q7b">padding</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q7c" name="q7" value="c">
+                                <label for="q7c">spacing</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q7d" name="q7" value="d">
+                                <label for="q7d">border-spacing</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 8 -->
+                    <div class="quiz-question">
+                        <span class="question-number">Question 8</span>
+                        <p class="question-text">Quel protocole est utilisé pour transférer des pages web ?</p>
+                        <div class="quiz-options">
+                            <div class="quiz-option">
+                                <input type="radio" id="q8a" name="q8" value="a">
+                                <label for="q8a">FTP</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q8b" name="q8" value="b">
+                                <label for="q8b">HTTP/HTTPS</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q8c" name="q8" value="c">
+                                <label for="q8c">SMTP</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q8d" name="q8" value="d">
+                                <label for="q8d">TCP</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 9 -->
+                    <div class="quiz-question">
+                        <span class="question-number">Question 9</span>
+                        <p class="question-text">Quelle balise HTML5 est utilisée pour définir une section de navigation
+                            ?</p>
+                        <div class="quiz-options">
+                            <div class="quiz-option">
+                                <input type="radio" id="q9a" name="q9" value="a">
+                                <label for="q9a">&lt;navigation&gt;</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q9b" name="q9" value="b">
+                                <label for="q9b">&lt;nav&gt;</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q9c" name="q9" value="c">
+                                <label for="q9c">&lt;menu&gt;</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q9d" name="q9" value="d">
+                                <label for="q9d">&lt;navbar&gt;</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 10 -->
+                    <div class="quiz-question">
+                        <span class="question-number">Question 10</span>
+                        <p class="question-text">Quel système de gestion de versions est le plus populaire ?</p>
+                        <div class="quiz-options">
+                            <div class="quiz-option">
+                                <input type="radio" id="q10a" name="q10" value="a">
+                                <label for="q10a">SVN</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q10b" name="q10" value="b">
+                                <label for="q10b">Git</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q10c" name="q10" value="c">
+                                <label for="q10c">Mercurial</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q10d" name="q10" value="d">
+                                <label for="q10d">CVS</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 11 -->
+                    <div class="quiz-question">
+                        <span class="question-number">Question 11</span>
+                        <p class="question-text">Quelle méthode JavaScript permet d'ajouter un élément à la fin d'un
+                            tableau ?</p>
+                        <div class="quiz-options">
+                            <div class="quiz-option">
+                                <input type="radio" id="q11a" name="q11" value="a">
+                                <label for="q11a">add()</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q11b" name="q11" value="b">
+                                <label for="q11b">push()</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q11c" name="q11" value="c">
+                                <label for="q11c">append()</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q11d" name="q11" value="d">
+                                <label for="q11d">insert()</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 12 -->
+                    <div class="quiz-question">
+                        <span class="question-number">Question 12</span>
+                        <p class="question-text">Quel attribut HTML est utilisé pour spécifier un texte alternatif pour
+                            une image ?</p>
+                        <div class="quiz-options">
+                            <div class="quiz-option">
+                                <input type="radio" id="q12a" name="q12" value="a">
+                                <label for="q12a">title</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q12b" name="q12" value="b">
+                                <label for="q12b">alt</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q12c" name="q12" value="c">
+                                <label for="q12c">description</label>
+                            </div>
+                            <div class="quiz-option">
+                                <input type="radio" id="q12d" name="q12" value="d">
+                                <label for="q12d">text</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="form-submit">Valider le Quiz</button>
+                </form>
+
+                <!-- Result Section (Hidden by default) -->
+                <div id="quizResult" class="quiz-result" style="display: none;">
+                    <div class="result-score" id="scoreDisplay"></div>
+                    <p class="result-message" id="resultMessage"></p>
+                    <div class="correct-answers" id="correctAnswers"></div>
+                    <button onclick="location.reload()" class="btn btn-primary"
+                        style="margin-top: 2rem;">Recommencer</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Mon Portfolio. Tous droits réservés.</p>
+                <p class="footer-subtitle">Créé avec passion par Votre Nom</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+
+</html>

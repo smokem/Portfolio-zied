@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Matières étudiées et projets réalisés">
+    <title>Matières & Projets - Mon Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2 class="logo">Mon Portfolio</h2>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="parcours.html" class="nav-link">Parcours</a></li>
+                <li><a href="competences.html" class="nav-link">Compétences</a></li>
+                <li><a href="experiences.html" class="nav-link">Expériences</a></li>
+                <li><a href="manifestations.html" class="nav-link">Manifestations</a></li>
+                <li><a href="matieres.html" class="nav-link active">Matières</a></li>
+                <li><a href="passions.html" class="nav-link">Passions</a></li>
+                <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="temoignage.html" class="nav-link">Témoignage</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Matières & Projets</h1>
+            <p class="page-subtitle">Cursus académique et travaux pratiques réalisés</p>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <div class="container">
+            <section>
+                <h2 class="section-title">Matières Étudiées</h2>
+                <div class="section-divider"></div>
+
+                <div class="competences-grid" style="margin-top: 2rem;">
+                    <article class="competence-card">
+                        <div class="competence-header">
+                            <div class="competence-icon">💻</div>
+                            <h3 class="competence-title">Programmation Web</h3>
+                        </div>
+                        <ul class="timeline-highlights">
+                            <li>HTML5 & CSS3 Avancé</li>
+                            <li>JavaScript et DOM Manipulation</li>
+                            <li>Frameworks modernes (React, Vue.js)</li>
+                            <li>Responsive Design et Mobile First</li>
+                            <li>Accessibilité et SEO</li>
+                        </ul>
+                    </article>
+
+                    <article class="competence-card">
+                        <div class="competence-header">
+                            <div class="competence-icon">🗄️</div>
+                            <h3 class="competence-title">Bases de Données</h3>
+                        </div>
+                        <ul class="timeline-highlights">
+                            <li>Modélisation de données (Merise, UML)</li>
+                            <li>SQL et requêtes avancées</li>
+                            <li>Administration MySQL/PostgreSQL</li>
+                            <li>Bases de données NoSQL (MongoDB)</li>
+                            <li>Optimisation et indexation</li>
+                        </ul>
+                    </article>
+
+                    <article class="competence-card">
+                        <div class="competence-header">
+                            <div class="competence-icon">⚙️</div>
+                            <h3 class="competence-title">Programmation Orientée Objet</h3>
+                        </div>
+                        <ul class="timeline-highlights">
+                            <li>Concepts POO (Encapsulation, Héritage, Polymorphisme)</li>
+                            <li>Java et C++</li>
+                            <li>Design Patterns</li>
+                            <li>UML et diagrammes de classes</li>
+                            <li>Bonnes pratiques SOLID</li>
+                        </ul>
+                    </article>
+
+                    <article class="competence-card">
+                        <div class="competence-header">
+                            <div class="competence-icon">🌐</div>
+                            <h3 class="competence-title">Réseaux & Systèmes</h3>
+                        </div>
+                        <ul class="timeline-highlights">
+                            <li>Architecture réseau TCP/IP</li>
+                            <li>Protocoles HTTP, FTP, DNS</li>
+                            <li>Sécurité réseau et pare-feu</li>
+                            <li>Administration Linux/Windows</li>
+                            <li>Virtualisation et conteneurisation</li>
+                        </ul>
+                    </article>
+
+                    <article class="competence-card">
+                        <div class="competence-header">
+                            <div class="competence-icon">📊</div>
+                            <h3 class="competence-title">Génie Logiciel</h3>
+                        </div>
+                        <ul class="timeline-highlights">
+                            <li>Méthodologies Agile et Scrum</li>
+                            <li>Gestion de projet informatique</li>
+                            <li>Tests unitaires et intégration</li>
+                            <li>Git et gestion de versions</li>
+                            <li>Documentation technique</li>
+                        </ul>
+                    </article>
+
+                    <article class="competence-card">
+                        <div class="competence-header">
+                            <div class="competence-icon">🔐</div>
+                            <h3 class="competence-title">Sécurité Informatique</h3>
+                        </div>
+                        <ul class="timeline-highlights">
+                            <li>Cryptographie et chiffrement</li>
+                            <li>Sécurité des applications web</li>
+                            <li>Authentification et autorisation</li>
+                            <li>Protection contre les attaques (XSS, SQL Injection)</li>
+                            <li>Audit de sécurité</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <section style="margin-top: 4rem;">
+                <h2 class="section-title">Projets Réalisés</h2>
+                <div class="section-divider"></div>
+
+                <div style="display: grid; gap: 2rem; margin-top: 2rem;">
+                    <article class="experience-card">
+                        <div class="experience-header">
+                            <h3 class="experience-title">Plateforme E-learning</h3>
+                            <span class="experience-duration">Projet de fin d'études</span>
+                        </div>
+                        <p class="experience-description">
+                            Développement d'une plateforme complète d'apprentissage en ligne permettant aux enseignants
+                            de créer des cours et aux étudiants de suivre leur progression.
+                        </p>
+                        <div class="diploma-image" style="height: 260px; margin-top: var(--spacing-md);">
+                            <img src="images/pfe.jpeg"
+                                alt="Capture du projet de fin d'études - Plateforme E-learning" loading="lazy"
+                                style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="experience-objectives">
+                            <h4>Technologies utilisées :</h4>
+                            <ul>
+                                <li>Frontend : React.js, Redux, Material-UI</li>
+                                <li>Backend : Node.js, Express, MongoDB</li>
+                                <li>Authentification JWT et gestion des rôles</li>
+                                <li>Upload de fichiers et streaming vidéo</li>
+                                <li>Système de notation et de progression</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="experience-card">
+                        <div class="experience-header">
+                            <h3 class="experience-title">Application de Gestion de Stock</h3>
+                            <span class="experience-duration">TP Programmation Java</span>
+                        </div>
+                        <p class="experience-description">
+                            Application desktop pour la gestion des stocks d'une entreprise avec interface graphique
+                            complète et base de données relationnelle.
+                        </p>
+                        <div class="experience-objectives">
+                            <h4>Fonctionnalités :</h4>
+                            <ul>
+                                <li>Interface JavaFX moderne et intuitive</li>
+                                <li>CRUD complet sur les produits et catégories</li>
+                                <li>Gestion des fournisseurs et commandes</li>
+                                <li>Génération de rapports PDF</li>
+                                <li>Système d'alertes pour stock faible</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="experience-card">
+                        <div class="experience-header">
+                            <h3 class="experience-title">Site Web Portfolio Personnel</h3>
+                            <span class="experience-duration">TP Programmation Web I</span>
+                        </div>
+                        <p class="experience-description">
+                            Création d'un site web personnel responsive avec design moderne, animations et
+                            fonctionnalités interactives.
+                        </p>
+                        <div class="experience-objectives">
+                            <h4>Caractéristiques :</h4>
+                            <ul>
+                                <li>Design responsive et mobile-first</li>
+                                <li>Animations CSS et JavaScript</li>
+                                <li>Formulaire de contact fonctionnel</li>
+                                <li>Quiz interactif avec notation</li>
+                                <li>Optimisation SEO et performances</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="experience-card">
+                        <div class="experience-header">
+                            <h3 class="experience-title">API REST pour Blog</h3>
+                            <span class="experience-duration">TP Développement Backend</span>
+                        </div>
+                        <p class="experience-description">
+                            Développement d'une API RESTful complète pour un système de blog avec authentification
+                            et gestion des articles.
+                        </p>
+                        <div class="experience-objectives">
+                            <h4>Implémentation :</h4>
+                            <ul>
+                                <li>Architecture MVC avec Express.js</li>
+                                <li>Authentification JWT et refresh tokens</li>
+                                <li>Validation des données avec Joi</li>
+                                <li>Documentation Swagger/OpenAPI</li>
+                                <li>Tests unitaires avec Jest</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Mon Portfolio. Tous droits réservés.</p>
+                <p class="footer-subtitle">Créé avec passion par Votre Nom</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

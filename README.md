@@ -272,13 +272,14 @@ Ce projet est créé à des fins éducatives dans le cadre du cours de Programma
 ## 👤 Auteur
 
 **Zied Cherif**
-- Email : zied.cherif@example.com
+- Email : czied30@gmail.com
 - LinkedIn : [Zied Cherif](https://linkedin.com/in/ziedcherif)
 - GitHub : [ZiedCherif](https://github.com/ZiedCherif)
 
 ## 🙏 Remerciements
 
 - Institut International de Technologie (IIT)
+- 
 - Professeur de Programmation Web I
 - Google Fonts pour les polices
 - Communauté des développeurs web
